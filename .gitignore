@@ -1,0 +1,87 @@
+# Excluir directorios completos
+myenv/
+Descargas/
+Documentos/
+Escritorio/
+Imágenes/
+Música/
+pem/
+Plantillas/
+Postman Agent/
+Público/
+snap/
+Vídeos/
+
+# O usar patrones más específicos
+*.zip
+*.log
+*.AppImage
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Archivos de configuración local
+.env
+.env.local
+.env.*.local
+
+# Archivos de IDE/Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de caché
+.cache/
+*.cache
+
+# Archivos de respaldo
+*.bak
+*.backup
+*_backup
+
+# Archivos comprimidos
+*.tar.gz
+*.rar
+*.7z
+
+# Archivos multimedia grandes (opcional)
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wmv
+*.flv
+*.webm
+*.mp3
+*.wav
+*.flac
+*.aac
+*.ogg
+
+# Archivos de imagen grandes (opcional)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.svg
+
+# Archivos de documentos (opcional)
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
